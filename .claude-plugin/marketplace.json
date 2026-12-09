@@ -28,6 +28,11 @@
       "name": "corpusiq-monthly-review",
       "source": "./plugins/corpusiq-monthly-review",
       "description": "One blended monthly close across billing, accounting, store and analytics sources."
+    },
+    {
+      "name": "corpusiq-search-visibility",
+      "source": "./plugins/corpusiq-search-visibility",
+      "description": "Why pages do not rank and why AI assistants do not cite the brand, from the site's own search data."
     }
   ]
 }

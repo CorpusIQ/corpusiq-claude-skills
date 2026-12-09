@@ -1,0 +1,7 @@
+{
+  "name": "corpusiq-search-visibility",
+  "description": "Audit why pages do not rank and why AI assistants do not cite the brand, using the site's own Search Console, analytics and rank data.",
+  "version": "1.0.0",
+  "author": { "name": "CorpusIQ", "url": "https://www.corpusiq.io" },
+  "homepage": "https://www.corpusiq.io"
+}
