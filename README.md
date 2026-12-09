@@ -1,8 +1,12 @@
 # CorpusIQ Skills for Claude
 
-Four Claude skills that turn a language model that guesses into a model that reads your own business numbers first.
+Five Claude skills that turn a language model that guesses into a model that reads your own business numbers first.
 
 A plain skill bundle can write a pitch deck, an investor email or a competitor brief. It cannot make those documents true, because the inputs live in your Stripe, QuickBooks, Shopify, HubSpot, GA4 and Search Console accounts, not in public data. These skills make the model pull the real numbers from your connected sources and cite them. Where a connector is missing, the skill says so instead of estimating.
+
+**An agent that answers from public data stops where your business begins.**
+
+That one line is the whole difference. Rankings, keywords and rival marketing pages describe the outside of a company. Revenue, margin, churn, ad spend and the pipeline that produced them live inside it. Most skills make the model sound like an expert on the outside. These skills make it correct about the inside, and honest about what it cannot see.
 
 ## What is inside
 
@@ -12,6 +16,7 @@ A plain skill bundle can write a pitch deck, an investor email or a competitor b
 | `corpusiq-investor-pack` | Builds a pitch deck and investor emails where traction, CAC, churn, margin and runway come from your own systems. |
 | `corpusiq-competitor-scout` | Compares a competitor's public claims against your measured numbers, and names the gaps. |
 | `corpusiq-monthly-review` | One blended monthly close across billing, accounting, store and analytics data, with the same metric defined the same way everywhere. |
+| `corpusiq-search-visibility` | Audits why pages do not rank and why AI assistants do not cite the brand, from the site's own Search Console and analytics data. |
 
 ## Requirements
 
