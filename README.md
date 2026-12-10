@@ -40,3 +40,7 @@ Copy any folder under `plugins/*/skills/` into `~/.claude/skills/`, or upload it
 Every skill here is instructed to stop and name the missing connector rather than produce a plausible number. A deck with a hole in it is worth more than a deck with an invented metric.
 
 MIT licensed. Built by CorpusIQ.
+
+---
+
+**Running an agent on a schedule?** The [Hermes production playbook](https://github.com/CorpusIQ/hermes-production-playbook) collects what breaks once an agent runs unattended: memory caps, cron overlap, guardrails, approval gates, cost ceilings and observability, with a copy-in kit of portable skills and three tested scripts.
